@@ -14,8 +14,9 @@ jobs:
       matrix:
         # pyproject.toml pins only lower bounds (torch>=2.0.0,
         # transformers>=4.35.0, ...), so a fresh install resolves whatever is
-        # newest at install time; current torch/transformers need Python>=3.10.
-        python-version: ["3.10", "3.11"]
+        # newest at install time. Python 3.10 is end-of-life (Oct 2026) and the
+        # security-patched pins in requirements-lock.txt need Python>=3.11.
+        python-version: ["3.11", "3.12"]
 
     steps:
       - uses: actions/checkout@v7
