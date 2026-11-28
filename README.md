@@ -5,7 +5,7 @@
 **A reproducible benchmark of demonstration-selection methods for few-shot in-context learning.**
 
 [![Tests](https://github.com/SatvikPraveen/Optimal-Demo-Selection-ICL/actions/workflows/tests.yml/badge.svg)](https://github.com/SatvikPraveen/Optimal-Demo-Selection-ICL/actions/workflows/tests.yml)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/github/license/SatvikPraveen/Optimal-Demo-Selection-ICL)](LICENSE)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![Linted with ruff](https://img.shields.io/badge/linted%20with-ruff-261230.svg)](https://github.com/astral-sh/ruff)
@@ -69,7 +69,7 @@ cost in wall time, calls and tokens.
 
 ## Installation
 
-Requires Python 3.10 or newer. A GPU is recommended for local models but not required.
+Requires Python 3.11 or newer. A GPU is recommended for local models but not required.
 
 ```bash
 git clone https://github.com/SatvikPraveen/Optimal-Demo-Selection-ICL.git
@@ -302,7 +302,7 @@ pre-commit install                      # runs both checks on every commit
 python tests/verify_setup.py            # installation diagnostic
 ```
 
-Continuous integration runs linting, the test suite on Python 3.10 and 3.11, and the smoke benchmark. The
+Continuous integration runs linting, the test suite on Python 3.11 and 3.12, and the smoke benchmark. The
 documentation site is built with MkDocs from the README and `docs/` on every push to `main`
 (`pip install -e ".[docs]" && python scripts/build_docs.py && mkdocs serve` to preview locally).
 See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the contribution workflow and [`CHANGELOG.md`](CHANGELOG.md) for

@@ -3,6 +3,13 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+- Minimum Python is now 3.11 (`requires-python = ">=3.11"`); CI tests 3.11 and 3.12.
+  Python 3.10 reached end of life in October 2026, and the security-patched pins in
+  `requirements-lock.txt` (pillow 13, filelock 4.2, tornado 6.6, soupsieve 4) need 3.11+.
+
 ## [0.2.0] - 2026-09-26
 
 Research-grade rewrite of the benchmark.
