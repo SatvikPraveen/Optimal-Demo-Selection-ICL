@@ -171,7 +171,7 @@ threadpoolctl==3.7.0
 tinycss2==1.5.1
 tokenizers==0.23.3
 torch==2.14.1
-tornado==6.5.10
+tornado==6.6.1
 tqdm==4.70.1
 traitlets==5.16.1
 transformers==5.19.0
