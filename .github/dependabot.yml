@@ -15,3 +15,8 @@ updates:
     groups:
       python-deps:
         patterns: ["*"]
+    ignore:
+      # sympy 1.14.0 (required by torch) declares mpmath<1.4, so a lock with
+      # mpmath 1.4.x does not resolve. Remove once sympy allows mpmath 1.4.
+      - dependency-name: "mpmath"
+        versions: [">=1.4"]
