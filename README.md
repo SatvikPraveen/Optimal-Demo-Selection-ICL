@@ -330,3 +330,7 @@ Kamisetty Yamini Preethi · Jonathan Tong · Satvik Praveen · Vinay Chandra Ban
 ## License
 
 Released under the [MIT License](LICENSE).
+
+---
+
+If this was useful, a star helps others find it.
